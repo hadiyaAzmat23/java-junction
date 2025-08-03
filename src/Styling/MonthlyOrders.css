@@ -1,0 +1,42 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background-color:  #0e0d0d;
+}
+
+.monthly-orders-wrapper {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.month-dropdown {
+  margin: 1rem 0;
+  padding: 8px 12px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid  #f3c77a;
+}
+
+.monthly-heading {
+  color: #f5c87a;
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.bills-list {
+  margin-top: 20px;
+  color: wheat
+}
+
+.bill-card {
+  background: #362C36;
+  border-radius: 12px;
+  padding: 15px;
+  margin-bottom: 1rem;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.05);
+  color: white;
+}
+

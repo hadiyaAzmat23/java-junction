@@ -1,0 +1,88 @@
+body {
+  background-color: #000;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.product-detail {
+  max-width: 70vw; 
+  margin: 40px auto;
+  padding: 40px;
+  background: oklch(37.752% 0.00824 17.238 / 0.644);
+  border-radius: 20px;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.5);
+  color: #f0f0f0;
+    position: relative; /* important for cross positioning */
+
+  text-align: center;
+}
+
+.product-detail img {
+  width: 900%;
+  max-width: 400px;  
+  height: auto;
+  margin-bottom: 30px;
+  border-radius: 16px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+  object-fit: contain;  
+}
+
+
+.product-detail h2 {
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+/* Paragraphs */
+.product-detail p {
+  font-size: 18px;
+  margin: 12px 0;
+  line-height: 1.6;
+}
+
+/* Add to Cart Button */
+.product-detail button {
+  padding: 14px 36px;
+  background-color: #b97b50;;
+  color: #fff;
+  font-size: 17px;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+  margin-top: 25px;
+}
+
+.product-detail button:hover {
+  background-color: #b97b50;;
+  transform: scale(1.05);
+}
+
+.add-toast {
+  margin-top: 16px;
+  padding: 10px 16px;
+  background-color: #2e7d32; /* Green */
+  color: white;
+  border-radius: 8px;
+  font-weight: bold;
+  animation: fadeInOut 2.5s ease-in-out forwards;
+}
+
+@keyframes fadeInOut {
+  0% { opacity: 0; transform: translateY(10px); }
+  10% { opacity: 1; transform: translateY(0); }
+  90% { opacity: 1; }
+  100% { opacity: 0; transform: translateY(-10px); }
+}
+.close-btn {
+  background: none;
+  border: none;
+  color: #b97b50;
+  font-size: 24px;
+  cursor: pointer;
+  position: absolute;
+  top: 20px;
+  right: 30px;
+}
